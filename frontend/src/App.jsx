@@ -20,7 +20,7 @@ function App() {
     try {
       setLoading(true);
 
-      const res = await axios.post("/generate", {
+      const res = await axios.post("https://ryze-backend.onrender.com/generate", {
 
         prompt,
         previousCode: code || null
